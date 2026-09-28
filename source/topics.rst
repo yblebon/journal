@@ -214,6 +214,11 @@ Reflexion personelle: premères bases pour devenir un bon cuisinier
 * Portez à ébullition et couvrez, puis faites mijoter à feu doux 5-10 min jusqu’à ce que le poisson soit cuit.
 * Décorez avec les feuilles de coriandre, si vous aimez, et les échalotes croustillantes pour ajouter une texture supplémentaire.
 
+La fameuse recette Marmitako: ragoût traditionnel de la côte basque
+-------------------------
+* Le marmitako, l’un des plats traditionnels de Bilbao, est un ragoût à base de thon frais, de pommes de terre, d’oignons, de poivrons et de tomates, cuit à feu doux pour obtenir une saveur intense et savoureuse.
+* De nombreux restaurants situés près du fleuve proposent le marmitako dans leurs menus familiaux, idéal pour reprendre des forces après une promenade à Bilbao ou un match à San Mamés.
+
 .. note::
 
    This project is under active development.
