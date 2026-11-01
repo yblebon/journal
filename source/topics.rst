@@ -219,6 +219,13 @@ La fameuse recette Marmitako: ragoût traditionnel de la côte basque
 * Le marmitako, l’un des plats traditionnels de Bilbao, est un ragoût à base de thon frais, de pommes de terre, d’oignons, de poivrons et de tomates, cuit à feu doux pour obtenir une saveur intense et savoureuse.
 * De nombreux restaurants situés près du fleuve proposent le marmitako dans leurs menus familiaux, idéal pour reprendre des forces après une promenade à Bilbao ou un match à San Mamés.
 
+
+Human Modern Slavery & Coercing
+---------------------
+* Coercion represents the predatory means used to control a victim, while exploitation is the damaging outcome or substance of that control
+* Exploitation (The Substance/End Goal): The actual unfair usage of a person for labor, services, or commercial gains. It is the structural outcome of the initial coercion
+* Together, they strip individuals of autonomy, transforming vulnerabilities into severe profit-driven abuse
+
 .. note::
 
    This project is under active development.
