@@ -169,17 +169,6 @@ Reflexion personelle: quels sont les atouts personnels?
 * Pour un developpeur beginner, le risque que l'IA produit ce que l'on veut faire, sans forcement ce que l'on doit faire. 
 * D'où l'importance d'avoir des bonnes gestes reflexes
 
-L'usage de l'IA dans la vie d'un développeur
--------------------------
-Reflexion personelle: quels sont les atouts personnels?
-
-* Super pratique, plus le modèle est stable, plus l'experience utilisateur est meilleur
-* Pour un developpeur beginner, le risque que l'IA produit ce que l'on veut faire, sans forcement ce que l'on doit faire. 
-* D'où l'importance d'avoir des bonnes gestes reflexes
-
-.. note::
-
-   This project is under active development.
 
 Le profil du colon au XXI siecle
 -------------------------
@@ -226,13 +215,12 @@ Human Modern Slavery and Coercing
 * Exploitation (The Substance/End Goal): The actual unfair usage of a person for labor, services, or commercial gains. It is the structural outcome of the initial coercion
 * Together, they strip individuals of autonomy, transforming vulnerabilities into severe profit-driven abuse
 
+
 Grooming
 ---------------------
-* A gradual process where an abuser befriends and manipulates a target to gain trust, create secrecy, and facilitate sexual abuse, exploitation, or other illegal acts such as financial abuse
+A gradual process where an abuser befriends and manipulates a target to gain trust, create secrecy, and facilitate sexual abuse, exploitation, or other illegal acts such as financial abuse
 
-* Exploitation (The Substance/End Goal): The actual unfair usage of a person for labor, services, or commercial gains. It is the structural outcome of the initial coercion
-* Together, they strip individuals of autonomy, transforming vulnerabilities into severe profit-driven abuse
-
+* 
 
 .. note::
 
